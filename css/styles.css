@@ -1,0 +1,95 @@
+:root{
+  --bg: #fffdfa;
+  --accent: #ff8a66;
+  --text: #222;
+  --muted: #666;
+  --maxw: 1000px;
+  --g:16px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: 'Inter', system-ui, -apple-system, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height:1.45;
+}
+
+.container{
+  width: calc(100% - 2*var(--g));
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 32px var(--g);
+}
+
+.site-header{
+  border-bottom: 1px solid #eee;
+  background: white;
+}
+.header-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.brand{font-weight:700;font-size:1.2rem;color:var(--accent)}
+
+.nav ul{list-style:none;display:flex;gap:12px}
+.nav a{text-decoration:none;color:var(--muted);padding:8px 10px;border-radius:8px}
+#navToggle{display:none;background:transparent;border:none;font-size:1.1rem}
+
+.hero{
+  display:flex;
+  gap:24px;
+  align-items:flex-start;
+  padding-top:28px;
+  padding-bottom:28px;
+}
+.hero-left{flex:1}
+.hero-right{width:360px}
+
+h2{font-size:1.6rem;margin-bottom:8px}
+h3{font-size:1.1rem;margin-bottom:10px;color:var(--accent)}
+p{color:var(--muted);margin-bottom:12px}
+
+.btn{
+  display:inline-block;
+  text-decoration:none;
+  padding:10px 14px;
+  border-radius:8px;
+  background:var(--accent);
+  color:white;
+  font-weight:600;
+  margin-right:8px;
+}
+.btn.secondary{background:#eee;color:var(--text)}
+
+.gifs img, .images img, .gallery-item{
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius:8px;
+  border:1px solid #f0f0f0;
+}
+
+.gifs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.images{display:flex;gap:8px}
+.images img{width: calc((100%/3) - 5px);}
+
+.features ul{list-style:disc;margin-left:18px;color:var(--muted)}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+
+.site-footer{border-top:1px solid #eee;padding-top:18px;color:var(--muted);font-size:0.95rem}
+
+@media (max-width:900px){
+  .hero{flex-direction:column}
+  .hero-right{width:100%}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .nav ul{display:none}
+  #navToggle{display:inline-block}
+}
+@media (max-width:520px){
+  .gallery-grid{grid-template-columns:1fr}
+  .images img{width:100%}
+}

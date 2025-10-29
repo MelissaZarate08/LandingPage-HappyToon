@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Landing Caricatura — Sencilla</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <h1 class="brand">HAPPYTOON</h1>
+      </div>
+
+      <nav class="nav" id="mainNav">
+        <button id="navToggle" aria-label="Abrir menú">☰</button>
+        <ul>
+          <li><a href="#features">Características</a></li>
+          <li><a href="#gallery">Galería</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h2>Bienvenido a un mundo caricaturesco</h2>
+        <p>En esta sección se muestra un poco de Hora de Aventura</p>
+
+        <div class="cta-row">
+          <a class="btn" href="#gallery">Ver galería</a>
+          <a class="btn secondary" href="#contact">Contacto</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="gifs">
+          <img src="../public/gifs/2IlI.gif" alt="GIF Hora de Aventura 1">
+          <img src="../public/gifs/7x9.gif" alt="GIF Hora de Aventura 2">
+        </div>
+
+        <div class="images">
+          <img src="../public/images/hour.jpg" alt="Caricatura 1">
+          <img src="../public/images/the.jpg" alt="Caricatura 2">
+          <img src="../public/images/time.jpg" alt="Caricatura 3">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <h3>¿Por qué?</h3>
+      <ul>
+        <li>Es una caricatura muy bonita</li>
+        <li>Tiene una gran historia</li>
+        <li>En el actuar de cada personaje hay un trasfondo psicológico</li>
+      </ul>
+    </section>
+
+    <section id="gallery" class="gallery container">
+      <h3>Galería</h3>
+      <div class="gallery-grid">
+        <img src="../public/images/hour.jpg" alt="Caricatura 1" class="gallery-item">
+        <img src="../public/images/the.jpg" alt="Caricatura 2" class="gallery-item">
+        <img src="../public/images/time.jpg" alt="Caricatura 3" class="gallery-item">
+      </div>
+    </section>
+
+    <footer id="contact" class="site-footer container">
+      <p>© <span id="year"></span> HappyToon-cdn</p>
+      <p>by: Melissa Zárate / Sujey Calderón</p>
+    </footer>
+  </main>
+
+  <script src="../js/main.js"></script
